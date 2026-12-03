@@ -8,6 +8,7 @@ Identify Valid Domain Email Address
 ```
 python3 oh365userfinder.py -r emails.txt
 python3 o365enum.py -u email.txt -m office.com
+python3 o365spray.py --enum -U users.txt --domain msplaintext.xyz
 ```
 ### M365 Password Spray
 ```
